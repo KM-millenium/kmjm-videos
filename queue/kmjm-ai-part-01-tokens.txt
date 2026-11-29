@@ -1,0 +1,5 @@
+Follow the Prompt 1/10: Your Question Becomes Numbers
+Type "Why is the sky blue?" and watch what your phone actually sends. It's not words.
+Part 1 of 10: Follow the Prompt. Your sentence is chopped into tokens (about 3/4 of a word each), and each token becomes a long list of numbers: Meta's biggest Llama 3 model uses 16,384 numbers per token and knows about 128,000 tokens. The model never sees letters. Only numbers. Tomorrow: stop 2, the data center, where the question is headed next.
+What word do you think gets chopped into the most pieces? Tell me below 👇
+#ai #howaiworks #tech #science #kmjmexplains #shorts
