@@ -4,3 +4,4 @@ kmjm-gps-einstein
 kmjm-wombat-cubes
 kmjm-ai-part-01-tokens
 kmjm-ai-part-02-data-center
+kmjm-ai-part-03-gpu
