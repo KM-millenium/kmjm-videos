@@ -6,3 +6,4 @@ kmjm-ai-part-01-tokens
 kmjm-ai-part-02-data-center
 kmjm-ai-part-03-gpu
 kmjm-ai-part-04-memory
+kmjm-ai-part-05-attention
